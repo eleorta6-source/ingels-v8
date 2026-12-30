@@ -1,0 +1,21 @@
+{
+  "name": "LyricFlow C1 — Aprende Inglés con 1,000 Canciones",
+  "short_name": "LyricFlow",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090D16",
+  "theme_color": "#090D16",
+  "description": "Aprende inglés progresivo A1→C2 con 1,000 canciones reales, voz oficial sin remixes y sincronización de letra.",
+  "icons": [
+    {
+      "src": "./icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "./icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
